@@ -41,7 +41,7 @@ main {
   display: grid;
   grid-template-columns: 2fr 1fr;
   gap: 1rem;
-  margin-top: 1rem;
+  margin-top: -1rem;
 }
 
 .portal-card {
@@ -94,6 +94,10 @@ main {
   margin-top: 0;
 }
 
+.overview ul{
+  padding:0px 20px;
+}
+
 .overview h2 {
   margin-top: 0;
   font-size: 1.35rem;
@@ -108,7 +112,7 @@ main {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: center;
   gap: 1rem;
-  margin: 2rem 0;
+  margin: 2rem 6rem;
 }
 
 .supporters img {

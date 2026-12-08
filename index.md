@@ -9,10 +9,10 @@ title: IOOS Animal Telemetry Network
 
 <section class="portal-links" aria-label="ATN links">
   <a class="portal-card data-portal" href="https://portal.atn.ioos.us/">
-    <span>Data Portal</span>
+    <span>⛯ Data Portal</span>
   </a>
-  <a class="portal-card help-link" href="{{ '/help/' | relative_url }}">
-    <span>Help</span>
+  <a class="portal-card help-link" href="https://ioos.github.io/ioos-atn-data/">
+    <span>🛈 Help</span>
   </a>
 </section>
 
@@ -22,7 +22,9 @@ title: IOOS Animal Telemetry Network
   </div>
   <aside>
     <h2>Quick Links</h2>
-    <a href="https://ioos.github.io/atn-docs/argos.html">Covering ARGOS Fees through the ATN</a>
+    <ul>
+      <li><a href="https://ioos.github.io/ioos-atn-data/argos.html">Covering ARGOS Fees through the ATN</a></li>
+    </ul>
   </aside>
 </section>
 
