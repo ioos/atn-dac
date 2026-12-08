@@ -46,7 +46,7 @@ main {
 
 .portal-card {
   display: flex;
-  min-height: clamp(90px, 16vw, 165px);
+  min-height: clamp(90px, 16vw, 205px);
   align-items: end;
   justify-content: end;
   padding: 1rem;
