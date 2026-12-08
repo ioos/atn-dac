@@ -9,10 +9,11 @@ Install Ruby and Bundler, then run:
 
 ```sh
 bundle install
-bundle exec jekyll serve --livereload
+bundle exec jekyll serve --baseurl "" --livereload
 ```
 
 Open <http://localhost:4000>. Jekyll rebuilds the page when files change.
 
-GitHub Pages publishing and the `atn.ioos.us` custom domain will be configured
-separately when the site is ready to go live.
+The `baseurl` is set to `/atn-dac` for the GitHub project-site preview. When
+the `atn.ioos.us` custom domain is configured, change `baseurl` in
+`_config.yml` to an empty string.

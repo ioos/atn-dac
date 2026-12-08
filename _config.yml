@@ -1,6 +1,6 @@
 title: IOOS Animal Telemetry Network
 description: The IOOS Animal Telemetry Network Data Assembly Center
 url: https://atn.ioos.us
-baseurl: ""
+baseurl: /atn-dac
 markdown: kramdown
 permalink: pretty

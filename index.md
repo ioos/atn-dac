@@ -27,9 +27,9 @@ title: IOOS Animal Telemetry Network
 </section>
 
 <section class="supporters" aria-label="ATN supporting organizations">
-  <img src="/images/atn-provider-logos-onr.png" alt="Office of Naval Research">
-  <img src="/images/atn-provider-logos-boem.png" alt="Bureau of Ocean Energy Management">
-  <img src="/images/atn-provider-logos-noaa.png" alt="NOAA">
-  <img src="/images/atn-provider-logos-mmc.png" alt="Marine Mammal Commission">
-  <img src="/images/atn-provider-logos-ioos.png" alt="Integrated Ocean Observing System">
+  <img src="{{ '/images/atn-provider-logos-onr.png' | relative_url }}" alt="Office of Naval Research">
+  <img src="{{ '/images/atn-provider-logos-boem.png' | relative_url }}" alt="Bureau of Ocean Energy Management">
+  <img src="{{ '/images/atn-provider-logos-noaa.png' | relative_url }}" alt="NOAA">
+  <img src="{{ '/images/atn-provider-logos-mmc.png' | relative_url }}" alt="Marine Mammal Commission">
+  <img src="{{ '/images/atn-provider-logos-ioos.png' | relative_url }}" alt="Integrated Ocean Observing System">
 </section>
