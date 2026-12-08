@@ -1,0 +1,133 @@
+:root {
+  color-scheme: light;
+  font-family: Roboto, Arial, sans-serif;
+  color: #17364b;
+  background: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  line-height: 1.6;
+}
+
+main {
+  width: min(100% - 2rem, 970px);
+  margin: 0 auto;
+}
+
+.hero {
+  min-height: clamp(190px, 34vw, 350px);
+  margin-right: calc((100% - 100vw) / 2);
+  margin-left: calc((100% - 100vw) / 2);
+  padding: clamp(110px, 23vw, 240px) max(1rem, calc((100vw - 970px) / 2)) 1rem;
+  background: #315b8a url("/images/bg.png") center / cover no-repeat;
+}
+
+.hero h1 {
+  display: inline-block;
+  margin: 0;
+  padding: 0.2em 0.45em;
+  color: #fff;
+  background: #5b859f;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+.portal-links {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.portal-card {
+  display: flex;
+  min-height: clamp(90px, 16vw, 165px);
+  align-items: end;
+  justify-content: end;
+  padding: 1rem;
+  border: 3px solid #0b424f;
+  background-position: center;
+  background-size: cover;
+  color: #0f414c;
+  text-decoration: none;
+}
+
+.portal-card span {
+  padding: 0.25rem 0.6rem;
+  background: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.portal-card:hover,
+.portal-card:focus-visible {
+  border-color: #5b859f;
+}
+
+.portal-card:hover span,
+.portal-card:focus-visible span {
+  color: #fff;
+  background: #5b859f;
+}
+
+.data-portal {
+  background-image: linear-gradient(#335b8a66, #335b8a66), url("/images/atn-nav-bg-1.png");
+}
+
+.help-link {
+  background-image: linear-gradient(#a6b8becb, #a6b8becb), url("/images/atn-nav-bg-3.png");
+}
+
+.overview {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.overview p {
+  margin-top: 0;
+}
+
+.overview h2 {
+  margin-top: 0;
+  font-size: 1.35rem;
+}
+
+.overview a {
+  color: #174e75;
+}
+
+.supporters {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.supporters img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .portal-links,
+  .overview {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-card {
+    min-height: 100px;
+  }
+
+  .supporters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

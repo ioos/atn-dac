@@ -1,4 +1,4 @@
-dist
-node_modules
-!src/help/index.pug
-src/help/
+_site/
+.jekyll-cache/
+.bundle/
+vendor/

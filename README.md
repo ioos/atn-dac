@@ -1,25 +1,18 @@
-# ATN DAC Landing
+# ATN DAC landing page
 
-The landing page for the IOOS ATN DAC.
+This is a small Jekyll site for GitHub Pages. The landing page content is in
+`index.md`; the shared page structure is in `_layouts/default.html`.
 
-### Development
+## Preview locally
 
-**Copy docs into place**
+Install Ruby and Bundler, then run:
 
-Follow the instructions in the `atn-docs` README file
-
-*OR*
-
-```
-cp -r ${ATN_DOCS_REPO}/_build/json/* src/help/
+```sh
+bundle install
+bundle exec jekyll serve --livereload
 ```
 
+Open <http://localhost:4000>. Jekyll rebuilds the page when files change.
 
-**Run**
-
-```bash
-npm install
-npm run browsersync
-```
-
-The development instance will be available by default at http://localhost:3000, and automatically refresh whenever files are changed.
+GitHub Pages publishing and the `atn.ioos.us` custom domain will be configured
+separately when the site is ready to go live.
