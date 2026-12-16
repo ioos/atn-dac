@@ -18,7 +18,11 @@ title: IOOS Animal Telemetry Network
 
 <section class="overview">
   <div>
-    <p>The ATN data management vision includes a regionally distributed data collection, management and sharing capacity that builds on and integrates as many existing data links as possible to enable local and regional needs to be addressed. At the heart of this system is a centralized data assembly center (DAC) currently located at Axiom Data Science. This DAC is a community resource where regional telemetry data is aggregated in a single place and one-stop-shopping is provided for access to all U.S. national animal telemetry data. The DAC both serves national stakeholder needs effectively as well as enables cost/time savings to principal investigators.</p>
+    <p>
+      The ATN data management vision includes a regionally distributed data collection, management and sharing capacity that builds on and integrates as many existing data links as possible to enable local and regional needs to be addressed. At the heart of this system is a centralized data assembly center (DAC) currently located at Axiom Data Science. 
+    </p><br>
+    <p>This DAC is a community resource where regional telemetry data is aggregated in a single place and one-stop-shopping is provided for access to all U.S. national animal telemetry data. The DAC both serves national stakeholder needs effectively as well as enables cost/time savings to principal investigators.
+    </p>
   </div>
   <aside>
     <h2>Quick Links</h2>
