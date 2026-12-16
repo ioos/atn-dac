@@ -3,8 +3,6 @@ layout: default
 title: IOOS Animal Telemetry Network
 ---
 
-## Test header
-
 <section class="hero" aria-labelledby="page-title">
   <h1 id="page-title">Animal Telemetry Network</h1>
 </section>
